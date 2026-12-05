@@ -1,0 +1,12 @@
+[package]
+name = "continuum"
+version = "0.1.0"
+edition = "2024"
+licence = "Apache 2.0"
+homepage = "https://jurelinac.com/z/p/continuum.html"
+repository = "https://github.com/jurelinac/continuum"
+readme = "README.md"
+keywords = ["", ""]
+categories = ["database-implementations"]
+
+[dependencies]
