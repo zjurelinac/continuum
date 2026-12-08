@@ -3,10 +3,11 @@ name = "continuum"
 version = "0.0.0"
 edition = "2024"
 license = "Apache-2.0"
+description = "A timeseries+geospatial database"
 homepage = "https://jurelinac.com/z/p/continuum.html"
 repository = "https://github.com/jurelinac/continuum"
 readme = "README.md"
-keywords = ["", ""]
+keywords = ["database", "timeseries", "geospatial", "sql"]
 categories = ["database-implementations"]
 
 [dependencies]
