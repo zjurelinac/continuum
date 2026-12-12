@@ -1,13 +1,13 @@
 [package]
 name = "contdb"
-version = "0.0.0"
+version = "0.0.1"
 edition = "2024"
 license = "Apache-2.0"
-description = "A timeseries+geospatial database"
+description = "An in-process or standalone timeseries database"
 homepage = "https://jurelinac.com/z/p/continuum.html"
 repository = "https://github.com/jurelinac/continuum"
 readme = "README.md"
-keywords = ["database", "timeseries", "geospatial", "sql"]
+keywords = ["database", "timeseries", "sql"]
 categories = ["database-implementations"]
 
 [dependencies]
